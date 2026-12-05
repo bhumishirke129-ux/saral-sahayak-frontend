@@ -1,0 +1,60 @@
+.ss-camera-modal {
+  max-width: 680px;
+}
+
+.ss-camera-modal__close {
+  min-height: 36px;
+  padding: 0.25rem 0.65rem;
+}
+
+.ss-camera-modal__viewport {
+  position: relative;
+  width: 100%;
+  min-height: 260px;
+  max-height: 60vh;
+  background-color: #161818;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ss-camera-modal__video,
+.ss-camera-modal__preview {
+  width: 100%;
+  max-height: 60vh;
+  object-fit: contain;
+  display: block;
+}
+
+.ss-camera-modal__video--hidden {
+  display: none;
+}
+
+.ss-camera-modal__loading {
+  padding: var(--space-8) var(--space-4);
+  color: var(--color-text-on-primary);
+}
+
+.ss-camera-modal__loading p {
+  color: var(--color-secondary);
+}
+
+.ss-camera-modal__hint {
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+@media (max-width: 479px) {
+  .ss-camera-modal__footer {
+    flex-direction: column;
+  }
+
+  .ss-camera-modal__footer .ss-btn {
+    width: 100%;
+  }
+}

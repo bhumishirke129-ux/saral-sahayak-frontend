@@ -1,0 +1,9 @@
+.ss-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.ss-layout__main {
+  flex: 1;
+}

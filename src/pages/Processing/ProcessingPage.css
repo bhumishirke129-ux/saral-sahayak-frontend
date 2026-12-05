@@ -1,0 +1,39 @@
+.ss-processing-card {
+  text-align: center;
+}
+
+.ss-processing-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--space-2);
+  text-align: left;
+}
+
+.ss-processing-step {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background-color: var(--color-secondary);
+  border: 1px solid var(--color-border);
+  font-size: var(--text-sm);
+}
+
+.ss-processing-step--active {
+  background-color: var(--color-primary-soft);
+  border-color: var(--color-info-border);
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.ss-progress__bar--step-0 {
+  width: 35%;
+}
+
+.ss-progress__bar--step-1 {
+  width: 70%;
+}
+
+.ss-progress__bar--step-2 {
+  width: 95%;
+}
